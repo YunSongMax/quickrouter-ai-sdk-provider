@@ -45,7 +45,8 @@
   "dependencies": {
     "@ai-sdk/openai-compatible": "^3.0.98",
     "@ai-sdk/provider": "^4.0.40",
-    "@ai-sdk/provider-utils": "^5.0.87"
+    "@ai-sdk/provider-utils": "^5.0.87",
+    "@types/json-schema": "7.0.15"
   },
   "peerDependencies": {
     "ai": "^7.0.188",
