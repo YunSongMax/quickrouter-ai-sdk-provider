@@ -2,6 +2,8 @@
 
 `quickrouter-ai-sdk-provider` connects AI SDK 7 language models to the [QuickRouter](https://quickrouter.ai) OpenAI-compatible Chat Completions endpoint. It requires Node.js 22.13 or later and includes ESM, CommonJS, and TypeScript declarations.
 
+**Resources:** [QuickRouter API Gateway](https://quickrouter.ai) · [Live Model Catalog & Pricing](https://quickrouter.ai/models) · [QuickRouter Switch One-Click Setup (19 Clients)](https://doc.quickrouter.ai/docs/tutorial-quickstart-tool.html) · [Antigravity & Client Setup Docs](https://doc.quickrouter.ai/docs/tutorial-antigravity.html)
+
 ## Install
 
 ```sh
